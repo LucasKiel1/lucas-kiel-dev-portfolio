@@ -1,6 +1,6 @@
 # Lucas Kiel | Portfólio profissional
 
-Portfólio público de **Lucas Kiel**, desenvolvedor profissional de software com foco em Minecraft. Aos 19 anos, tem mais de cinco anos de experiência desenvolvendo plugins, sistemas de jogo e ferramentas para redes de servidores.
+Portfólio público de **Lucas Kiel**, desenvolvedor profissional de software com foco em Minecraft. Aos 19 anos, tem 1 ano de experiência desenvolvendo plugins, sistemas de jogo e ferramentas para redes de servidores.
 
 ## Sobre
 
